@@ -16,14 +16,14 @@
     "@clouddeck/storage": "workspace:*",
     "@fastify/cors": "^11.4.3",
     "@fastify/helmet": "^13.2.0",
-    "@fastify/multipart": "^10.1.8",
-    "@fastify/rate-limit": "^11.2.2",
-    "@fastify/websocket": "^11.3.7",
+    "@fastify/multipart": "^10.1.9",
+    "@fastify/rate-limit": "^11.3.0",
+    "@fastify/websocket": "^11.3.8",
     "fastify": "^5.12.8",
     "fastify-raw-body": "^6.0.3",
-    "jose": "^6.2.17",
-    "nodemailer": "^10.6.0",
-    "ws": "^8.23.0",
+    "jose": "^6.2.19",
+    "nodemailer": "^10.6.2",
+    "ws": "^8.23.1",
     "y-protocols": "^1.0.7",
     "y-websocket": "^2.1.0",
     "yjs": "^13.6.33",
@@ -39,6 +39,6 @@
     "@types/ws": "^8.18.2",
     "tsx": "^4.23.15",
     "typescript": "^5.9.3",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
