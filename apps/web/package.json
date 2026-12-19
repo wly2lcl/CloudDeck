@@ -11,15 +11,15 @@
   },
   "dependencies": {
     "@clouddeck/contracts": "workspace:*",
-    "next": "^16.4.6",
+    "next": "^16.5.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "y-websocket": "^2.1.0",
     "yjs": "^13.6.33"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "typescript": "^5.9.3"
   }
